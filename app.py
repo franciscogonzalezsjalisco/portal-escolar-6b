@@ -10,7 +10,7 @@ import time
 # =====================================================================
 # ⚙️ 1. BLOQUE DE CONFIGURACIÓN
 # =====================================================================
-st.set_page_config(page_title='Portal Escolar 6° "B" Urb. 690', layout="centered")
+st.set_page_config(page_title='Portal Escolar 6° "B" Urbana 690 José Elías Moreno', layout="centered")
 
 NOMBRE_MAESTRO = "Mtro. Francisco González"
 PASS_MAESTRO = st.secrets.get("PASS_MAESTRO", "6B2627")
@@ -97,7 +97,7 @@ st.markdown(f"""
 st.markdown(f"""
     <div style='text-align: center;'>
         <img src="{URL_ESCUDO}" width="120" style="margin-bottom: 10px;">
-        <h2 style='margin-top:0;'>URBANA 1115</h2>
+        <h2 style='margin-top:0;'>URBANA 690</h2>
         <h4 style='color: #457B9D !important;'>6° "B"</h4>
     </div>
     """, unsafe_allow_html=True)
