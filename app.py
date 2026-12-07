@@ -13,7 +13,7 @@ import time
 st.set_page_config(page_title='Portal Escolar 6° "B" Urbana 690 José Elías Moreno', layout="centered")
 
 NOMBRE_MAESTRO = "Mtro. Francisco González"
-PASS_MAESTRO = st.secrets.get("PASS_MAESTRO", "6B2627")
+PASS_MAESTRO = st.secrets.get("PASS_MAESTRO", "PROFE1987")
 
 # 📚 Bases de datos por Trimestre (Mtro. Francisco González - 6° "B")
 TRIMESTRES = {
